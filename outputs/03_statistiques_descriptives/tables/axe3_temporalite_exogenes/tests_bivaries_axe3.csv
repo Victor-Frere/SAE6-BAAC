@@ -1,0 +1,21 @@
+variable_x;variable_y;methode;statistique;ddl;min_effectif_theorique;p_value;cramer_v;intensite_effet;p_value_bh
+atm;surf;Chi-2 de Pearson;88163,18;5;194,89;0,00000000000000e+00;0,8392;Lien marqué / fort;0,00000000000000e+00
+lum;tranche_horaire;Chi-2 de Pearson;67601,03;9;732,79;0,00000000000000e+00;0,4243;Lien marqué / fort;0,00000000000000e+00
+jour_semaine;tranche_horaire;Chi-2 de Pearson;4990,92;18;1434,88;0,00000000000000e+00;0,1153;Lien modéré;0,00000000000000e+00
+vacances_lbl;trajet;Chi-2 de Pearson;1292,57;5;1365,29;2,60573119076684e-277;0,1016;Lien modéré;1,04229247630674e-276
+lum;grave_bin;Chi-2 de Pearson;1255,84;3;1470,93;5,60726574483922e-272;0,1002;Lien modéré;1,86908858161307e-271
+lum;grav;Chi-2 de Pearson;1632,70;9;223,79;0,00000000000000e+00;0,0659;Lien faible;0,00000000000000e+00
+atm;grave_bin;Chi-2 de Pearson;383,83;5;160,91;9,04928335182231e-81;0,0554;Lien faible;2,01095185596051e-80
+jour_semaine;grave_bin;Chi-2 de Pearson;271,79;6;2880,23;8,97407481370387e-56;0,0466;Lien très faible / marginal;1,49567913561731e-55
+tranche_horaire;grave_bin;Chi-2 de Pearson;264,57;3;2025,02;4,61675170168796e-57;0,0460;Lien très faible / marginal;9,23350340337593e-57
+tranche_horaire;grav;Chi-2 de Pearson;592,12;9;308,09;1,02954250313214e-121;0,0397;Lien très faible / marginal;2,94155000894898e-121
+atm;grav;Chi-2 de Pearson;462,34;15;24,48;5,13875982331870e-89;0,0351;Lien très faible / marginal;1,28468995582967e-88
+jour_semaine;grav;Chi-2 de Pearson;313,54;18;438,20;7,83461062292889e-56;0,0289;Lien très faible / marginal;1,42447465871434e-55
+mois_lbl;grave_bin;Chi-2 de Pearson;95,90;11;1569,85;1,15376959933350e-15;0,0277;Lien très faible / marginal;1,44221199916687e-15
+saison;grave_bin;Chi-2 de Pearson;82,30;3;5102,75;9,86276984525930e-18;0,0256;Lien très faible / marginal;1,40896712075133e-17
+vacances_lbl;grav;Chi-2 de Pearson;58,34;3;1396,63;1,32942662907301e-12;0,0216;Lien très faible / marginal;1,47714069897001e-12
+vacances_lbl;grave_bin;Chi-2 de Pearson;57,41;1;9179,82;3,54463310851468e-14;0,0214;Lien très faible / marginal;4,17015659825256e-14
+mois_lbl;grav;Chi-2 de Pearson;143,61;33;238,84;9,42043355134806e-16;0,0196;Lien très faible / marginal;1,25605780684641e-15
+saison;grav;Chi-2 de Pearson;111,72;9;776,34;6,55164598980006e-20;0,0172;Lien très faible / marginal;1,00794553689232e-19
+ferie_lbl;grav;Chi-2 de Pearson;28,53;3;86,08;2,80872690060992e-06;0,0151;Lien très faible / marginal;2,95655463222097e-06
+ferie_lbl;grave_bin;Chi-2 de Pearson;20,46;1;565,81;6,08907443060238e-06;0,0128;Lien très faible / marginal;6,08907443060238e-06

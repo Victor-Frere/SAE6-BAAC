@@ -1,0 +1,15 @@
+variable;voisinage;moran_I;moran_esperance;moran_z;moran_p_value;geary_C;geary_z;geary_p_value;conclusion;moran_p_bh
+pct_meteo_degrad;Contiguïté Queen (W);0,6107;-0,0105;9,197;3,67571219909723e-20;0,3680;8,966;3,08294009256758e-19;Autocorrélation spatiale POSITIVE significative (clusters géographiques);5,14599707873613e-19
+nb_accidents;Contiguïté Queen (W);0,5498;-0,0105;9,014;1,98384852024848e-19;0,3543;7,507;6,03874065251346e-14;Autocorrélation spatiale POSITIVE significative (clusters géographiques);1,38869396417394e-18
+pct_65_plus;Contiguïté Queen (W);0,4941;-0,0105;7,497;6,52650516790561e-14;0,5075;6,910;4,83416633672158e-12;Autocorrélation spatiale POSITIVE significative (clusters géographiques);3,04570241168929e-13
+pct_pietons;Contiguïté Queen (W);0,3517;-0,0105;5,363;8,16367708948599e-08;0,6273;5,283;1,26903464467764e-07;Autocorrélation spatiale POSITIVE significative (clusters géographiques);2,85728698132010e-07
+taux_grave_usager;Contiguïté Queen (W);0,3466;-0,0105;5,283;1,27279457461182e-07;0,6428;5,078;3,82203467692238e-07;Autocorrélation spatiale POSITIVE significative (clusters géographiques);3,56382480891310e-07
+age_median;Contiguïté Queen (W);0,2958;-0,0105;4,537;5,70206388532816e-06;0,7158;4,024;5,72721563159399e-05;Autocorrélation spatiale POSITIVE significative (clusters géographiques);1,33048157324324e-05
+pct_2rm_edp;Contiguïté Queen (W);0,2724;-0,0105;4,237;2,26080058883921e-05;0,6821;4,353;1,34119745108306e-05;Autocorrélation spatiale POSITIVE significative (clusters géographiques);4,52160117767841e-05
+taux_mortalite_usr;Contiguïté Queen (W);0,2251;-0,0105;3,484;4,93246077209545e-04;0,7601;3,414;6,39416273181397e-04;Autocorrélation spatiale POSITIVE significative (clusters géographiques);8,63180635116703e-04
+pct_sans_secu;Contiguïté Queen (W);0,1967;-0,0105;3,119;1,81583077925816e-03;0,8041;2,644;8,19386020328684e-03;Autocorrélation spatiale POSITIVE significative (clusters géographiques);2,82462565662380e-03
+pct_vma_rapide;Contiguïté Queen (W);0,1556;-0,0105;2,455;1,41062289037823e-02;0,7977;2,889;3,86905818492531e-03;Autocorrélation spatiale POSITIVE significative (clusters géographiques);1,97487204652952e-02
+pct_hors_agglo;Contiguïté Queen (W);0,0927;-0,0105;1,530;1,26136437436730e-01;0,8637;1,930;5,36434143421178e-02;Absence d'autocorrélation spatiale significative (non rejet de H0);1,60537284010383e-01
+pct_route_dept;Contiguïté Queen (W);0,0670;-0,0105;1,144;2,52604493097795e-01;0,8929;1,536;1,24430708019343e-01;Absence d'autocorrélation spatiale significative (non rejet de H0);2,94705241947428e-01
+pct_nuit_sans_ecl;Contiguïté Queen (W);0,0510;-0,0105;0,909;3,63434834386001e-01;0,9146;1,221;2,21931625224823e-01;Absence d'autocorrélation spatiale significative (non rejet de H0);3,91391360108001e-01
+pct_weekend;Contiguïté Queen (W);0,0346;-0,0105;0,670;5,02816781769429e-01;0,9557;0,623;5,33034681901957e-01;Absence d'autocorrélation spatiale significative (non rejet de H0);5,02816781769429e-01

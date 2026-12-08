@@ -1,0 +1,4 @@
+groupe;n;moyenne;ecart_type;mediane;q25;q75;iqr
+Conducteur;92581;40,72;17,32;38;26;53;27
+Passager;23205;30,04;20,18;24;17;41;24
+Piéton;9401;43,73;25,86;43;20;66;46

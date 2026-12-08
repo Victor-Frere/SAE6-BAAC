@@ -1,0 +1,44 @@
+variable;modalite;effectif;pct
+agg;En agglomération;75665;60,44
+agg;Hors agglomération;49522;39,56
+catr;Voie Communales;49976;39,92
+catr;Route Départementale;46773;37,36
+catr;Autoroute;14298;11,42
+catr;Route nationale;9052;7,23
+catr;Routes de métropole urbaine;3609;2,88
+catr;Autre;1479;1,18
+vma;31-50 km/h;56353;45,02
+vma;71-90 km/h;29879;23,87
+vma;<= 30 km/h;20553;16,42
+vma;51-70 km/h;10138;8,10
+vma;91-110 km/h;4965;3,97
+vma;111-130 km/h;3299;2,64
+nbv;2 voies;83691;66,85
+nbv;1 voie;12642;10,10
+nbv;4 voies;11985;9,57
+nbv;3 voies;11847;9,46
+nbv;5 voies et +;5022;4,01
+circ;Bidirectionnelle;80736;64,49
+circ;A sens unique;24201;19,33
+circ;A chaussées séparées;19559;15,62
+circ;Avec voies d'affectation variable;691;0,55
+prof;Plat;102043;81,51
+prof;Pente;19761;15,79
+prof;Côte;3383;2,70
+plan;Partie rectiligne;102101;81,56
+plan;En courbe à gauche;10851;8,67
+plan;En courbe à droite;10543;8,42
+plan;En « S »;1692;1,35
+surf;Normale;97866;78,18
+surf;Surface modifiée;27321;21,82
+infra;Aucun;105679;84,42
+infra;Autres;7940;6,34
+infra;Carrefour aménagé;6887;5,50
+infra;Souterrain - Pont;3882;3,10
+infra;Chantier;799;0,64
+situ;Sur chaussée;107520;85,89
+situ;Sur accotement;7101;5,67
+situ;Autres;4129;3,30
+situ;Sur piste cyclable;2561;2,05
+situ;Sur trottoir;2301;1,84
+situ;Sur autre voie spéciale;1575;1,26

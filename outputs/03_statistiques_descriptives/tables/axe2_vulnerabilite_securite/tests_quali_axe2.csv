@@ -1,0 +1,17 @@
+variable_x;variable_y;methode;statistique;ddl;min_effectif_theorique;p_value;cramer_v;intensite_effet;p_value_bh
+catu;presence_secu_lbl;Chi-2 de Pearson;46039,38;2;1671,70;0,00000000000000e+00;0,6064;Lien marqué / fort;0,00000000000000e+00
+catv;presence_secu_lbl;Chi-2 de Pearson;16925,71;11;38,94;0,00000000000000e+00;0,3677;Lien marqué / fort;0,00000000000000e+00
+catu;tranche_age;Chi-2 de Pearson;21364,48;8;499,91;0,00000000000000e+00;0,2921;Lien marqué / fort;0,00000000000000e+00
+catv;grav;Chi-2 de Pearson;20898,95;33;6,00;0,00000000000000e+00;0,2359;Lien marqué / fort;0,00000000000000e+00
+presence_secu_lbl;grav;Chi-2 de Pearson;6259,07;3;610,29;0,00000000000000e+00;0,2236;Lien marqué / fort;0,00000000000000e+00
+catv;grave_bin;Chi-2 de Pearson;6144,23;11;39,46;0,00000000000000e+00;0,2215;Lien marqué / fort;0,00000000000000e+00
+catu;trajet;Chi-2 de Pearson;11190,41;10;251,95;0,00000000000000e+00;0,2114;Lien marqué / fort;0,00000000000000e+00
+catu;grav;Chi-2 de Pearson;7278,86;6;257,73;0,00000000000000e+00;0,1705;Lien modéré;0,00000000000000e+00
+trajet;grave_bin;Chi-2 de Pearson;2023,58;5;604,55;0,00000000000000e+00;0,1271;Lien modéré;0,00000000000000e+00
+tranche_age;grave_bin;Chi-2 de Pearson;1768,30;4;1199,55;0,00000000000000e+00;0,1188;Lien modéré;0,00000000000000e+00
+trajet;grav;Chi-2 de Pearson;4580,33;15;91,98;0,00000000000000e+00;0,1104;Lien modéré;0,00000000000000e+00
+catu;grave_bin;Chi-2 de Pearson;1517,29;2;1694,01;0,00000000000000e+00;0,1101;Lien modéré;0,00000000000000e+00
+presence_secu_lbl;grave_bin;Chi-2 de Pearson;1302,64;1;4011,31;3,02222931779721e-285;0,1020;Lien modéré;3,45397636319681e-285
+tranche_age;grav;Chi-2 de Pearson;3678,09;12;182,50;0,00000000000000e+00;0,0990;Lien faible;0,00000000000000e+00
+sexe;grav;Chi-2 de Pearson;1223,47;3;1075,11;5,93678434741642e-265;0,0989;Lien faible;6,33256997057751e-265
+sexe;grave_bin;Chi-2 de Pearson;185,69;1;7066,50;2,77452480806490e-42;0,0385;Lien très faible / marginal;2,77452480806490e-42

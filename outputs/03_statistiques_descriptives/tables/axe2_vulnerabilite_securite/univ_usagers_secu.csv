@@ -1,0 +1,31 @@
+variable;modalite;effectif;pct
+catu;Conducteur;92581;73,95
+catu;Passager;23205;18,54
+catu;Piéton;9401;7,51
+catv;Véhicule léger seul;78347;62,58
+catv;> 125 cm3;10447;8,35
+catv;Véhicule utilitaire;9620;7,68
+catv;Vélo;6249;4,99
+catv;< 50 cm3;6087;4,86
+catv;> 50 cm3 et <= 125 cm3;3865;3,09
+catv;EDP;3565;2,85
+catv;Transport commun;2467;1,97
+catv;Poids Lourd;2254;1,80
+catv;Autre véhicule;1177;0,94
+catv;Tracteur;890;0,71
+catv;> 50 cm3;219;0,17
+tranche_age;25-44;45884;36,65
+tranche_age;45-64;30143;24,08
+tranche_age;15-24;28182;22,51
+tranche_age;65+;14321;11,44
+tranche_age;0-14;6657;5,32
+sexe;Masculin;85971;68,67
+sexe;Féminin;39216;31,33
+trajet;Promenade - loisirs;72561;57,96
+trajet;Domicile - travail;21766;17,39
+trajet;Utilisation professionnelle;12357;9,87
+trajet;Autre;10860;8,68
+trajet;Courses - achats;4288;3,43
+trajet;Domicile - école;3355;2,68
+presence_secu_lbl;Équipement présent;102926;82,22
+presence_secu_lbl;Aucun équipement;22261;17,78

@@ -1,0 +1,6 @@
+variable;voisinage;moran_I;moran_esperance;moran_z;moran_p_value;geary_C;geary_z;geary_p_value;conclusion
+taux_grave_usager;Contiguïté Queen (W);0,3466;-0,0105;5,283;1,27279457461182e-07;0,6428;5,078;3,82203467692238e-07;Autocorrélation spatiale POSITIVE significative (clusters géographiques)
+taux_grave_usager;Contiguïté Rook (W);0,3466;-0,0105;5,283;1,27279457461182e-07;0,6428;5,078;3,82203467692238e-07;Autocorrélation spatiale POSITIVE significative (clusters géographiques)
+taux_grave_usager;KNN (k = 4, W);0,4204;-0,0105;6,529;6,62233317462992e-11;0,6571;4,849;1,23901672452406e-06;Autocorrélation spatiale POSITIVE significative (clusters géographiques)
+taux_grave_usager;KNN (k = 8, W);0,3337;-0,0105;7,498;6,47046446578209e-14;0,7541;4,721;2,35226463003569e-06;Autocorrélation spatiale POSITIVE significative (clusters géographiques)
+taux_grave_usager;Distance <= 100 km (W);0,2864;-0,0105;4,004;6,23704252264720e-05;0,7076;3,818;1,34809256535406e-04;Autocorrélation spatiale POSITIVE significative (clusters géographiques)

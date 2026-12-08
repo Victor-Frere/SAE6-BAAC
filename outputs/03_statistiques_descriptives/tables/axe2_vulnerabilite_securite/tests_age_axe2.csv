@@ -1,0 +1,5 @@
+variable_quanti;variable_groupe;nb_groupes;test_variance;stat_variance;p_variance;test_principal;stat_principal;p_principal;test_complementaire;stat_complementaire;p_complementaire;ecart_medianes_max_min;ecart_moyennes_max_min
+age;grav;4;Bartlett;1047,49;8,97458561263726e-227;Kruskal-Wallis (robuste grand n);1993,64;0,00000000000000e+00;ANOVA de Welch (comparaison moyennes);619,80;0,00000000000000e+00;15;11,57
+age;grave_bin;2;Bartlett;944,69;1,89108187100263e-207;Wilcoxon-Mann-Whitney (robuste grand n);1074440756,50;3,52877313177679e-64;Welch (comparaison moyennes);-23,22;3,00053994503598e-118;2;3,60
+age;catu;3;Bartlett;3792,29;0,00000000000000e+00;Kruskal-Wallis (robuste grand n);7639,51;0,00000000000000e+00;ANOVA de Welch (comparaison moyennes);2891,99;0,00000000000000e+00;19;13,69
+age;presence_secu_lbl;2;Bartlett;1144,80;6,04582895741438e-251;Wilcoxon-Mann-Whitney (robuste grand n);1101372182,50;1,41213368716405e-19;Welch (comparaison moyennes);-1,05;2,92031876524402e-01;2;0,16

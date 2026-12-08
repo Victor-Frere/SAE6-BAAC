@@ -1,0 +1,42 @@
+variable;modalite;effectif;pct
+mois_lbl;Juil.;11957;9,55
+mois_lbl;Juin;11553;9,23
+mois_lbl;Oct.;10983;8,77
+mois_lbl;Sept.;10603;8,47
+mois_lbl;Août;10595;8,46
+mois_lbl;Avr.;10559;8,43
+mois_lbl;Mai;10365;8,28
+mois_lbl;Déc.;10294;8,22
+mois_lbl;Nov.;10224;8,17
+mois_lbl;Mars;10030;8,01
+mois_lbl;Janv.;9312;7,44
+mois_lbl;Févr.;8712;6,96
+saison;Été;34105;27,24
+saison;Automne;31810;25,41
+saison;Printemps;30954;24,73
+saison;Hiver;28318;22,62
+jour_semaine;Vendredi;20585;16,44
+jour_semaine;Samedi;18924;15,12
+jour_semaine;Jeudi;18164;14,51
+jour_semaine;Mercredi;17314;13,83
+jour_semaine;Mardi;17268;13,79
+jour_semaine;Lundi;16948;13,54
+jour_semaine;Dimanche;15984;12,77
+tranche_horaire;12h-18h;47056;37,59
+tranche_horaire;18h-24h;34535;27,59
+tranche_horaire;06h-12h;32358;25,85
+tranche_horaire;00h-06h;11238;8,98
+lum;Plein jour;81719;65,28
+lum;Nuit avec éclairage public allumé;19525;15,60
+lum;Nuit sans éclairage;15780;12,61
+lum;Crépuscule ou aube;8163;6,52
+atm;Normale;96243;76,88
+atm;Pluie légère;15491;12,37
+atm;Temps couvert;5400;4,31
+atm;Route modifiée;4030;3,22
+atm;Visibilité altérée;3130;2,50
+atm;Autre;893;0,71
+vacances_lbl;Hors vacances;74243;59,31
+vacances_lbl;Vacances scolaires;50944;40,69
+ferie_lbl;Jour non férié;122047;97,49
+ferie_lbl;Jour férié;3140;2,51

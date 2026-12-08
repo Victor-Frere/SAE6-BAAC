@@ -1,0 +1,36 @@
+variable;modalite;effectif;pct
+grav;Indemne;52920;42,27
+grav;Blessé léger;49709;39,71
+grav;Blessé hospitalisé;19126;15,28
+grav;Tué;3432;2,74
+grave_bin;Non grave (Indemne/Léger);102629;81,98
+grave_bin;Grave (Tué/Hosp.);22558;18,02
+catu;Conducteur;92581;73,95
+catu;Passager;23205;18,54
+catu;Piéton;9401;7,51
+agg;En agglomération;75665;60,44
+agg;Hors agglomération;49522;39,56
+catr;Voie Communales;49976;39,92
+catr;Route Départementale;46773;37,36
+catr;Autoroute;14298;11,42
+catr;Route nationale;9052;7,23
+catr;Routes de métropole urbaine;3609;2,88
+catr;Autre;1479;1,18
+vma;31-50 km/h;56353;45,02
+vma;71-90 km/h;29879;23,87
+vma;<= 30 km/h;20553;16,42
+vma;51-70 km/h;10138;8,10
+vma;91-110 km/h;4965;3,97
+vma;111-130 km/h;3299;2,64
+presence_secu_lbl;Équipement présent;102926;82,22
+presence_secu_lbl;Aucun équipement;22261;17,78
+lum;Plein jour;81719;65,28
+lum;Nuit avec éclairage public allumé;19525;15,60
+lum;Nuit sans éclairage;15780;12,61
+lum;Crépuscule ou aube;8163;6,52
+atm;Normale;96243;76,88
+atm;Pluie légère;15491;12,37
+atm;Temps couvert;5400;4,31
+atm;Route modifiée;4030;3,22
+atm;Visibilité altérée;3130;2,50
+atm;Autre;893;0,71

@@ -1,0 +1,4 @@
+variable_x;variable_y;methode;statistique;ddl;min_effectif_theorique;p_value;cramer_v;intensite_effet;p_value_bh
+lum;heure_lbl;Chi-2 de Pearson;93372,99;69;83,86;0,00000000000000e+00;0,4986;Lien marqué / fort;0,00000000000000e+00
+heure_lbl;grave_bin;Chi-2 de Pearson;446,60;23;231,73;4,27511561350389e-80;0,0597;Lien faible;4,27511561350389e-80
+heure_lbl;grav;Chi-2 de Pearson;931,21;69;35,26;3,15267876547306e-151;0,0498;Lien très faible / marginal;4,72901814820959e-151

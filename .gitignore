@@ -1,1 +1,7 @@
-# Les donnees BAAC brutes et traitees sont versionnees dans le depot.
+
+# Fichiers generes ou volumineux
+data/geo/
+data/processed/dataset_pre_traitement.csv
+data/processed/dataset_analytique_clean.csv
+data/processed/dataset_imputed.csv
+**/Thumbs.db
